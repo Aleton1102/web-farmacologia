@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LGR Fitness LLC | Entrenamiento y alimentación online</title>
+    <meta name="description" content="Asesorías fitness online y entrenamiento personal presencial en Louisville. Sesiones de 1 hora por $40.00 y planes Básico, Completo y Premium con LGR Fitness LLC." />
+    <meta name="theme-color" content="#111417" />
+    <meta property="og:title" content="LGR Fitness LLC | Asesorías fitness online" />
+    <meta property="og:description" content="Entrenamiento, alimentación y acompañamiento online a tu medida. Elige tu plan Básico, Completo o Premium." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="canonical" href="https://alejandroarmenteros.com/" />
+    <link rel="icon" type="image/png" href="assets/lgr-fitness-logo-256.png" />
+    <link rel="stylesheet" href="styles.css?v=20261029" />
+    <script src="script.js?v=20261029" defer></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer data-icons></script>
+    <script async src="https://js.stripe.com/v3/buy-button.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "LGR Fitness LLC",
+        "description": "Asesorías fitness online de entrenamiento y alimentación personalizada.",
+        "serviceType": ["Entrenamiento personalizado", "Entrenamiento personal presencial en Louisville", "Alimentación fitness", "Educación en farmacología deportiva", "Orientación en suplementación"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="LGR Fitness LLC, inicio">
+          <span class="brand-symbol" aria-hidden="true"><img src="assets/lgr-fitness-logo-256.png" srcset="assets/lgr-fitness-logo-256.png 256w, assets/lgr-fitness-logo-512.png 512w" sizes="88px" alt="" width="256" height="256" /></span>
+          <span class="brand-name"><strong>LGR</strong> FITNESS <small>LLC</small></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav" data-nav-toggle>
+          <i data-lucide="menu" aria-hidden="true"></i>
+          <span class="menu-fallback" aria-hidden="true"></span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Navegación principal" data-nav>
+          <a href="#areas">Áreas</a>
+          <a href="#presencial">Presencial</a>
+          <a href="#planes">Planes</a>
+          <a href="protocolo.html">Protocolo</a>
+          <a href="calculadora.html">Calculadora</a>
+          <a class="nav-contact" href="contacto.html">Contacto <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1800&q=80" srcset="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=80 1000w, https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1800&q=80 1800w" sizes="100vw" alt="Atleta entrenando con una barra de pesas" width="1800" height="1200" fetchpriority="high" />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="eyebrow hero-eyebrow"><span aria-hidden="true"></span> Asesorías online</p>
+          <h1 id="hero-title">LGR FITNESS<span class="hero-llc">LLC</span></h1>
+          <p class="hero-tagline">Tu objetivo. Un plan a tu medida.</p>
+          <p class="hero-description">Entrenamiento, alimentación y acompañamiento personalizado para avanzar contigo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#planes">Ver planes <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            <a class="hero-contact" href="contacto.html">Comenzar ahora <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          </div>
+          <p class="hero-detail">Personalizado <span aria-hidden="true">/</span> Online <span aria-hidden="true">/</span> A tu ritmo</p>
+        </div>
+      </section>
+      <section id="areas" class="section areas-section" aria-labelledby="areas-title">
+        <div class="container">
+          <div class="section-heading">
+            <div><p class="eyebrow">Nuestras áreas</p><h2 id="areas-title">Lo esencial para tu progreso.</h2></div>
+            <p>Cuatro áreas. Un enfoque personalizado.</p>
+          </div>
+          <div class="areas-grid">
+            <article id="alimentacion" class="area-item">
+              <div class="area-heading"><i data-lucide="salad" aria-hidden="true"></i><span class="area-number">01</span></div>
+              <h3>Alimentación</h3>
+              <p>Un plan adaptado a tus objetivos, preferencias y rutina. Hábitos que puedas mantener.</p>
+              <a class="text-link" href="contacto.html?area=alimentacion">Consultar <i data-lucide="arrow-up-right" aria-hidden="true"></i><span class="sr-only"> sobre alimentación</span></a>
+            </article>
+            <article id="entrenamientos" class="area-item">
+              <div class="area-heading"><i data-lucide="dumbbell" aria-hidden="true"></i><span class="area-number">02</span></div>
+              <h3>Entrenamientos</h3>
+              <p>Rutinas a tu medida según tu nivel, tiempo y equipo disponible. Con ajustes según tu progreso.</p>
+              <a class="text-link" href="contacto.html?area=entrenamientos">Consultar <i data-lucide="arrow-up-right" aria-hidden="true"></i><span class="sr-only"> sobre entrenamientos</span></a>
+            </article>
+            <article id="farmacologia" class="area-item">
+              <div class="area-heading"><i data-lucide="flask-conical" aria-hidden="true"></i><span class="area-number">03</span></div>
+              <h3>Farmacología deportiva</h3>
+              <p>Información educativa y orientación para abordar tus dudas con un profesional sanitario.</p>
+              <a class="text-link" href="contacto.html?area=farmacologia">Consultar <i data-lucide="arrow-up-right" aria-hidden="true"></i><span class="sr-only"> sobre farmacología deportiva</span></a>
+              <a class="text-link" href="calculadora.html">Calculadora de péptidos <i data-lucide="calculator" aria-hidden="true"></i></a>
+              <a class="text-link" href="protocolo.html">Protocolo de Alejandro <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </article>
+            <article id="suplementacion" class="area-item">
+              <div class="area-heading"><i data-lucide="pill" aria-hidden="true"></i><span class="area-number">04</span></div>
+              <h3>Suplementación</h3>
+              <p>Orientación en suplementación como complemento de tu entrenamiento y alimentación.</p>
+              <a class="text-link" href="contacto.html?area=suplementacion">Consultar <i data-lucide="arrow-up-right" aria-hidden="true"></i><span class="sr-only"> sobre suplementación</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="presencial" class="section personal-section" aria-labelledby="personal-title">
+        <div class="container personal-layout">
+          <div class="personal-copy">
+            <p class="eyebrow">Entrenamiento personal</p>
+            <h2 id="personal-title">Entreno Presencial</h2>
+            <p>Los entrenamientos presenciales se llevarán a cabo en un gimnasio de nuestra elección, únicamente en Louisville.</p>
+            <p>Las chicas entrenarán con <strong>Lisandra Gonzalez</strong> y los chicos con <strong>Alejandro Armenteros</strong>.</p>
+            <p>Comunícate para programar tus sesiones, ya que no habrá horario abierto.</p>
+          </div>
+          <div class="session-booking">
+            <dl class="session-details">
+              <div><dt>Por sesión</dt><dd>$40.00</dd></div>
+              <div><dt>Duración</dt><dd>1 h</dd></div>
+            </dl>
+            <p class="session-location"><i data-lucide="map-pin" aria-hidden="true"></i> Louisville</p>
+            <div class="session-checkout" aria-label="Comprar Entreno Presencial">
+              <stripe-buy-button
+                buy-button-id="buy_btn_1UNjPzEPq81s3Y6rfD4Io8Ni"
+                publishable-key="pk_live_51TfTqFEPq81s3Y6rXjMd6GCpFUcCv5obvoVWWOwKKNmzVphW6CFBea3lyIcmMbGL6AyhIer0S1bpW1HB97m9715d00OIaqqeTs"
+              ></stripe-buy-button>
+            </div>
+            <a class="text-link session-question" href="contacto.html?area=presencial">Coordinar sesión <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <p class="session-note">Solo con cita previa.</p>
+          </div>
+        </div>
+      </section>
+      <section id="planes" class="section plans-section" aria-labelledby="planes-title">
+        <div class="container">
+          <div class="section-heading">
+            <div><p class="eyebrow">Planes de asesoría</p><h2 id="planes-title">Elige cómo quieres avanzar.</h2></div>
+            <p>El acompañamiento que encaja contigo.</p>
+          </div>
+          <div class="plans-grid">
+            <article class="plan-card">
+              <span class="plan-label">Lo esencial</span>
+              <h3>Plan Básico</h3>
+              <p class="plan-description">Una base clara para comenzar.</p>
+              <ul class="plan-features">
+                <li>Entrenamiento personalizado</li>
+                <li>Guía general de alimentación</li>
+                <li>Ajustes mensuales</li>
+              </ul>
+              <div class="plan-checkout" aria-label="Comprar Plan Básico">
+                <stripe-buy-button
+                  buy-button-id="buy_btn_1UNjCVEPq81s3Y6rrYIeeTxJ"
+                  publishable-key="pk_live_51TfTqFEPq81s3Y6rXjMd6GCpFUcCv5obvoVWWOwKKNmzVphW6CFBea3lyIcmMbGL6AyhIer0S1bpW1HB97m9715d00OIaqqeTs"
+                ></stripe-buy-button>
+                <a class="text-link plan-question" href="contacto.html?plan=basico">Consultar Básico <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+            <article class="plan-card">
+              <span class="plan-label">Entrenamiento + alimentación</span>
+              <h3>Plan Completo</h3>
+              <p class="plan-description">Todo conectado, con seguimiento.</p>
+              <ul class="plan-features">
+                <li>Entrenamiento personalizado</li>
+                <li>Alimentación personalizada</li>
+                <li>Seguimiento semanal</li>
+                <li>Ajustes según tu progreso</li>
+              </ul>
+              <div class="plan-checkout" aria-label="Comprar Plan Completo">
+                <stripe-buy-button
+                  buy-button-id="buy_btn_1UNjBPEPq81s3Y6rROCnXkoW"
+                  publishable-key="pk_live_51TfTqFEPq81s3Y6rXjMd6GCpFUcCv5obvoVWWOwKKNmzVphW6CFBea3lyIcmMbGL6AyhIer0S1bpW1HB97m9715d00OIaqqeTs"
+                ></stripe-buy-button>
+                <a class="text-link plan-question" href="contacto.html?plan=completo">Consultar Completo <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+            <article class="plan-card plan-premium">
+              <span class="plan-label">Acompañamiento cercano</span>
+              <h3>Plan Premium</h3>
+              <p class="plan-description">Más apoyo en cada etapa.</p>
+              <ul class="plan-features">
+                <li>Entrenamiento personalizado</li>
+                <li>Alimentación personalizada</li>
+                <li>Orientación en suplementación</li>
+                <li>Seguimiento frecuente</li>
+                <li>Soporte directo y ajustes continuos</li>
+              </ul>
+              <div class="plan-checkout" aria-label="Comprar Plan Premium">
+                <stripe-buy-button
+                  buy-button-id="buy_btn_1UNj7oEPq81s3Y6rkTIWdWui"
+                  publishable-key="pk_live_51TfTqFEPq81s3Y6rXjMd6GCpFUcCv5obvoVWWOwKKNmzVphW6CFBea3lyIcmMbGL6AyhIer0S1bpW1HB97m9715d00OIaqqeTs"
+                ></stripe-buy-button>
+                <a class="text-link plan-question" href="contacto.html?plan=premium">Consultar Premium <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="plan-help"><p>¿No sabes por dónde empezar?</p><a class="text-link" href="contacto.html">Te ayudamos a elegir <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div><a class="brand brand-full" href="index.html" aria-label="LGR Fitness LLC, inicio"><img src="assets/lgr-fitness-logo-256.png" srcset="assets/lgr-fitness-logo-256.png 256w, assets/lgr-fitness-logo-512.png 512w" sizes="220px" alt="LGR Fitness LLC" width="256" height="256" loading="lazy" decoding="async" /></a><p class="team-credit">Alejandro Armenteros y Lisandra Gonzalez</p></div>
+          <nav class="footer-nav" aria-label="Navegación del pie de página"><a href="#areas">Áreas</a><a href="#presencial">Presencial</a><a href="#planes">Planes</a><a href="protocolo.html">Protocolo</a><a href="calculadora.html">Calculadora</a><a href="contacto.html">Contacto</a></nav>
+        </div>
+        <div class="footer-bottom"><p>© <span data-year>2026</span> LGR Fitness LLC.</p><p class="legal">La información ofrecida no sustituye la evaluación médica profesional. Los planes son personalizados según la información proporcionada por el cliente.</p></div>
+      </div>
+    </footer>
+  </body>
+</html>

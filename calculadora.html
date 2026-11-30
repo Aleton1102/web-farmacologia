@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Calculadora de Péptidos | LGR Fitness LLC</title>
+  <meta name="description" content="Calculadora educativa de concentración y equivalencias U-100 con lupa, modo líquido y fórmulas guardadas. No prescribe dosis.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://alejandroarmenteros.com/calculadora.html">
+  <link rel="icon" type="image/png" href="assets/lgr-fitness-logo-256.png">
+  <script src="calculadora.js?v=20261029" defer></script>
+  <script src="calculadora-app.js?v=20261029" defer></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer data-icons></script>
+
+  <link rel="stylesheet" href="calculadora.css?v=20261029">
+
+</head>
+<body>
+  <a class="skip-link" href="#calculadora">Saltar a la calculadora</a>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="lgr-heading">
+        <a class="lgr-logo" href="index.html" aria-label="LGR Fitness LLC, volver al inicio"><img src="assets/lgr-fitness-logo-256.png" srcset="assets/lgr-fitness-logo-256.png 256w, assets/lgr-fitness-logo-512.png 512w" sizes="168px" alt="LGR Fitness LLC" width="256" height="256"></a>
+        <div>
+        <span class="brand-tag">LGR Fitness LLC · U-100</span>
+        <h1>Calculadora de Péptidos</h1>
+        <p class="subtitle">Equivalencias matemáticas y escala ilustrativa de jeringa U-100.</p>
+        </div>
+      </div>
+      <div>
+        <button id="themeBtn" class="btn-theme" type="button">
+          <span id="themeIcon"><i data-lucide="moon" aria-hidden="true"></i></span>
+          <span id="themeText">Modo Oscuro</span>
+        </button>
+      </div>
+    </header>
+
+    <p class="safety-notice"><strong>Solo cálculo matemático.</strong> No recomienda dosis, diluyentes ni pautas de uso. Confirma la etiqueta y el resultado con tu médico o farmacéutico. La lista de productos y potencias no acredita su seguridad ni aprobación para uso humano.</p>
+    <!-- Main Grid -->
+    <main id="calculadora" class="grid-layout">
+      <!-- Left: Input Controls -->
+      <section class="card" aria-label="Parámetros">
+        <div class="card-header">
+          <h2 class="card-title"><i data-lucide="settings" aria-hidden="true"></i> Parámetros del Vial</h2>
+          <button id="resetBtn" class="btn-reset" type="button">Restablecer</button>
+        </div>
+
+        <!-- Mode: Reconstituted vs Liquid -->
+        <div class="seg-group">
+          <span class="seg-label" id="mode-label">Tipo de preparación</span>
+          <div class="seg" role="radiogroup" aria-labelledby="mode-label">
+            <div>
+              <input type="radio" name="mode" id="mode-mix" value="mix" checked>
+              <label for="mode-mix">
+                <span>Vial en polvo</span>
+                <span class="sub">Según indicación del producto</span>
+              </label>
+            </div>
+            <div>
+              <input type="radio" name="mode" id="mode-liquid" value="liquid">
+              <label for="mode-liquid">
+                <span>Solución líquida</span>
+                <span class="sub">Ya diluido / concentración</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Syringe size U-100 -->
+        <div class="seg-group">
+          <span class="seg-label" id="syringe-label">Jeringa de Insulina (U-100)</span>
+          <div class="seg syr-seg" role="radiogroup" aria-labelledby="syringe-label">
+            <div>
+              <input type="radio" name="syringe" id="s30" value="30">
+              <label for="s30">
+                <span style="font-family:var(--font-mono);font-size:1.1rem;font-weight:700;">30 UI</span>
+                <span class="sub">0.3 mL · paso 1</span>
+              </label>
+            </div>
+            <div>
+              <input type="radio" name="syringe" id="s50" value="50">
+              <label for="s50">
+                <span style="font-family:var(--font-mono);font-size:1.1rem;font-weight:700;">50 UI</span>
+                <span class="sub">0.5 mL · paso 1</span>
+              </label>
+            </div>
+            <div>
+              <input type="radio" name="syringe" id="s100" value="100" checked>
+              <label for="s100">
+                <span style="font-family:var(--font-mono);font-size:1.1rem;font-weight:700;">100 UI</span>
+                <span class="sub">1.0 mL · paso 2</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preset selection -->
+        <div class="field" style="border-top:1px solid var(--line);padding-top:1rem;">
+          <label for="presetSelect">Péptido o Fármaco</label>
+          <select id="presetSelect" class="select-styled">
+            <option value="">Personalizado</option>
+            <optgroup label="Control de peso">
+              <option value="sema">Semaglutida</option>
+              <option value="tirz">Tirzepatida</option>
+              <option value="reta">Retatrutida</option>
+              <option value="cagri">Cagrilintida</option>
+              <option value="cagrisema">CagriSema</option>
+            </optgroup>
+            <optgroup label="Recuperación y Tejidos">
+              <option value="bpc">BPC-157</option>
+              <option value="tb">TB-500</option>
+              <option value="ghk">GHK-Cu</option>
+            </optgroup>
+            <optgroup label="Hormona de Crecimiento &amp; GH">
+              <option value="ipa">Ipamorelina</option>
+              <option value="cjc">CJC-1295</option>
+              <option value="tesa">Tesamorelina</option>
+              <option value="serm">Sermorelina</option>
+              <option value="frag">HGH Frag 176-191</option>
+              <option value="hgh">Somatropina (HGH)</option>
+            </optgroup>
+            <optgroup label="Longevidad &amp; Celular">
+              <option value="nad">NAD+</option>
+              <option value="mots">MOTS-c</option>
+              <option value="ss31">SS-31</option>
+              <option value="epi">Epitalón</option>
+              <option value="pt">PT-141</option>
+            </optgroup>
+          </select>
+          <p id="presetHint" class="field-hint" style="display:none;color:var(--accent);font-weight:500;"></p>
+        </div>
+
+        <!-- Vial Strength -->
+        <div class="field">
+          <label id="vialLabel" for="vialInput">Potencia total en el vial</label>
+          <div class="control">
+            <input id="vialInput" type="number" inputmode="decimal" aria-describedby="vialHint" step="any" min="0" value="">
+            <select id="vialUnitSelect" aria-label="Unidad del vial">
+              <option value="mg" selected>mg</option>
+              <option value="mcg">mcg</option>
+              <option value="iu">UI del fármaco</option>
+            </select>
+            <span id="liquidSuffix" class="suffix" style="display:none;">/ mL</span>
+          </div>
+          <p id="vialHint" class="field-hint">Cantidad total de sustancia en polvo indicada en la etiqueta.</p>
+          <div id="vialChips" class="chip-wrap"></div>
+        </div>
+
+        <!-- Diluent (Water) -->
+        <div id="diluentGroup" class="field">
+          <label for="diluentInput">Volumen final de la solución</label>
+          <div class="control">
+            <input id="diluentInput" type="number" inputmode="decimal" step="any" min="0" value="">
+            <span class="suffix">mL</span>
+          </div>
+          <p class="field-hint">Volumen total tras la reconstitución indicada por el fabricante o profesional sanitario.</p>
+          <div class="chip-wrap">
+            <span class="chip-label">Comunes:</span>
+            <button type="button" class="chip" data-water="1">1 mL</button>
+            <button type="button" class="chip" data-water="1.5">1.5 mL</button>
+            <button type="button" class="chip" data-water="2">2 mL</button>
+            <button type="button" class="chip" data-water="2.5">2.5 mL</button>
+            <button type="button" class="chip" data-water="3">3 mL</button>
+          </div>
+        </div>
+
+        <!-- Desired Dose -->
+        <div class="field" style="border-top:1px solid var(--line);padding-top:1rem;">
+          <label for="doseInput">Dosis indicada</label>
+          <div class="control">
+            <input id="doseInput" type="number" inputmode="decimal" step="any" min="0" value="">
+            <select id="doseUnitSelect" aria-label="Unidad de dosis">
+              <option value="mcg" selected>mcg</option>
+              <option value="mg">mg</option>
+              <option value="iu">UI del fármaco</option>
+            </select>
+          </div>
+          <p class="field-hint">Cantidad prescrita. La calculadora no recomienda dosis ni frecuencia.</p>
+        </div>
+
+        <!-- Frequency & Reconstitution Date -->
+        <div class="field" style="border-top:1px solid var(--line);padding-top:1rem;">
+          <span class="field-label" id="frequency-label">Frecuencia indicada (opcional)</span>
+          <div class="chip-wrap" id="freqChips" role="group" aria-labelledby="frequency-label">
+            <button type="button" class="chip" data-freq="daily">Diario</button>
+            <button type="button" class="chip" data-freq="eod">Día por medio</button>
+            <button type="button" class="chip" data-freq="3w">3× semana</button>
+            <button type="button" class="chip" data-freq="2w">2× semana</button>
+            <button type="button" class="chip" data-freq="weekly">Semanal</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="mixDateInput">Fecha de reconstitución (opcional)</label>
+          <input type="date" id="mixDateInput" class="select-styled" style="padding:0.45rem 0.75rem;">
+          <p id="mixDateHint" class="field-hint"></p>
+        </div>
+      </section>
+
+      <!-- Right: Hero Visualizer & Results -->
+      <section style="display:grid;gap:1.5rem;" aria-label="Resultados">
+        <!-- Hero Card -->
+        <div class="hero-card">
+          <div id="heroBar" class="hero-bar ok"></div>
+          <div class="hero-body">
+            <div class="hero-top">
+              <div>
+                <span class="readout-label">Equivalencia en escala U-100</span>
+                <div class="readout-num-wrap">
+                  <span id="readoutNum" class="readout-num">—</span>
+                  <span class="readout-unit">UI</span>
+                  <span id="readoutMl" class="readout-ml"></span>
+                </div>
+              </div>
+              <div id="statusBadge" class="badge-status ok">Completa los datos</div>
+            </div>
+
+            <div id="actionMsg" class="action-instruction" role="status" aria-live="polite" aria-atomic="true">
+              Completa los datos para obtener la equivalencia.
+            </div>
+
+            <!-- Syringe Figure -->
+            <div class="syringe-box">
+              <div class="syringe-box-header">
+                <span id="syrSpecLabel">Jeringa U-100 · 100 UI</span>
+                <span>1 UI = 0.01 mL</span>
+              </div>
+              <div id="syringeSvgContainer"></div>
+            </div>
+
+            <!-- Zoom lens -->
+            <div id="zoomLensBox" class="zoom-box">
+              <div class="zoom-box-header">
+                <span style="font-weight:700;text-transform:uppercase;"><i data-lucide="zoom-in" aria-hidden="true"></i> Lupa de la escala</span>
+                <span>Alinear borde frontal del pistón con la línea</span>
+              </div>
+              <div id="syringeZoomContainer" style="overflow:hidden;border-radius:6px;background:var(--panel);padding:4px;"></div>
+            </div>
+
+            <!-- Key metrics grid -->
+            <div id="metricsGrid" class="metrics-grid"></div>
+
+            <!-- Better syringe suggestion -->
+            <div id="suggestionBox" style="display:none;margin-top:1rem;padding:0.85rem;border-radius:9px;background:var(--accent-soft);color:var(--ink);font-size:0.85rem;justify-content:space-between;align-items:center;">
+              <span id="suggestionText"></span>
+              <button id="applyFinerBtn" type="button" class="btn solid" style="padding:0.3rem 0.75rem;font-size:0.8rem;min-height:0;">Cambiar</button>
+            </div>
+
+            <!-- Clinical alerts / Notes -->
+            <div id="notesContainer" class="notes-list"></div>
+
+            <!-- Math Explanation -->
+            <div id="mathExplainBox" style="margin-top:1rem;padding:0.85rem;border-radius:8px;background:var(--row);font-family:var(--font-mono);font-size:0.78rem;color:var(--muted);line-height:1.5;"></div>
+
+            <!-- Summary & Actions -->
+            <div class="summary-box">
+              <div id="summaryText" class="summary-text"></div>
+              <div class="btn-row">
+                <button id="copyBtn" class="btn solid" type="button" style="flex:1;">
+                  <i data-lucide="copy" aria-hidden="true"></i> Copiar Resumen
+                </button>
+                <button id="shareBtn" class="btn" type="button">
+                  <i data-lucide="share-2" aria-hidden="true"></i> Compartir
+                </button>
+              </div>
+              <p id="copyStatus" class="field-hint" role="status"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inverse Water Calculator: Misma dosis, otra agua -->
+        <div id="altWaterCard" class="card">
+          <h3 class="card-title"><i data-lucide="droplets" aria-hidden="true"></i> Comparación de volúmenes</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin-top:0.25rem;">
+            Simulación matemática de volúmenes finales. No cambies el diluyente ni la reconstitución basándote en estos valores.
+          </p>
+          <div class="tbl-wrap" tabindex="0" role="region" aria-label="Comparación matemática de volúmenes">
+            <table>
+              <thead>
+                <tr>
+                  <th>Volumen final</th>
+                  <th>Concentración</th>
+                  <th>Equivalencia U-100</th>
+                  <th>Lectura</th>
+                  <th style="text-align:right;">Acción</th>
+                </tr>
+              </thead>
+              <tbody id="altWaterTbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Saved Formulas (LocalStorage) -->
+        <div class="card">
+          <h3 class="card-title"><i data-lucide="bookmark" aria-hidden="true"></i> Mis Fórmulas Guardadas</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin-top:0.25rem;">
+            Guarda tus dosis en este navegador para recuperarlas con un solo clic.
+          </p>
+          <div class="formula-save">
+            <input id="formulaNameInput" aria-label="Nombre del cálculo" maxlength="100" class="select-styled" placeholder="Nombre del cálculo">
+            <button id="saveFormulaBtn" class="btn solid" type="button" style="flex-shrink:0;">Guardar</button>
+          </div>
+          <ul id="savedList" class="saved-list"></ul>
+          <p id="storageStatus" class="field-hint" role="status"></p>
+        </div>
+
+        <!-- Reconstitution Guide -->
+        <details class="guide">
+          <summary>
+            <span><i data-lucide="clipboard-check" aria-hidden="true"></i> Comprobaciones de seguridad</span>
+            <span style="font-size:0.8rem;color:var(--muted);">▼</span>
+          </summary>
+          <ol>
+            <li><strong>Producto:</strong> Confirma su identidad, procedencia, indicación y potencia con tu médico o farmacéutico.</li>
+            <li><strong>Preparación:</strong> Sigue exclusivamente las instrucciones específicas del fabricante y del profesional sanitario sobre diluyente, técnica y volumen final.</li>
+            <li><strong>Dosis y dispositivo:</strong> Comprueba la cantidad prescrita, las unidades y la graduación real de la jeringa. La lupa es ilustrativa.</li>
+            <li><strong>Conservación:</strong> Verifica las condiciones y el plazo de uso del producto concreto; registrar una fecha no establece su estabilidad.</li>
+            <li><strong>Dudas:</strong> No uses el producto si no puedes confirmar estos datos. Los productos destinados solo a investigación no son para administración humana.</li>
+          </ol>
+        </details>
+
+        <!-- Clinical Disclaimer Footer -->
+        <footer class="disclaimer">
+          <p><strong>Nota sobre jeringas U-100:</strong> 100 UI equivalen a 1 mL (1 UI = 0.01 mL). Estas unidades miden volumen de líquido, no la potencia biológica del fármaco.</p>
+          <p>Esta calculadora realiza únicamente cálculos matemáticos orientativos. No sustituye la prescripción ni el asesoramiento de un profesional de la salud.</p>
+          <a href="index.html" style="color:var(--accent);font-weight:600;">Volver a LGR Fitness LLC</a>
+          <a href="protocolo.html" style="color:var(--accent);font-weight:600;">Protocolo de Alejandro</a>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+
+</body>
+</html>

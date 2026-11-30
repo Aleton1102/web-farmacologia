@@ -1,0 +1,6 @@
+# Revalidate pages and shared assets after each repository deployment.
+<IfModule mod_headers.c>
+  <FilesMatch "^(index\.html|contacto\.html|calculadora\.html|protocolo\.html|styles\.css|script\.js|protocolo\.css|protocolo\.js|calculadora\.css|calculadora\.js|calculadora-app\.js)$">
+    Header set Cache-Control "no-cache, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>
